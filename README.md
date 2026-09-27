@@ -13,7 +13,7 @@ src/
 ├── components/        # SiteHeader, PublicationPreview, PaperList, …
 ├── pages/             # routes: index, papers, cv, notes/
 ├── content/           # MDX research notes
-└── styles/            # shared styles and the home research index
+└── styles/            # shared styles and the home layout
 public/                # static assets (images, etc.)
 ```
 
