@@ -10,7 +10,7 @@ Built with [Astro](https://astro.build/), with MDX notes and KaTeX math renderin
 src/
 ├── config/site.ts     # site name, affiliation, nav, external links
 ├── data/              # cv, papers, research areas (typed content)
-├── components/        # Rail, PaperList, ResearchAreas, …
+├── components/        # SiteHeader, TransportStudy, PaperList, …
 ├── pages/             # routes: index, papers, cv, notes/
 ├── content/           # MDX research notes
 └── styles/site.css
