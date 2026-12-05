@@ -19,7 +19,7 @@ export type CVEntry = {
 export type CVSection = readonly CVEntry[];
 
 export const cv = {
-  lastUpdated: "November 2026",
+  lastUpdated: "December 2026",
 
   education: [
     {
@@ -51,7 +51,7 @@ export const cv = {
       date: "Sep 2025 – present",
       details: [
         "Advisor: Prof. Youngjoon Hong.",
-        "Astra: Kantorovich Attention (two-sided transport attention) for efficient quarter-degree probabilistic weather forecasting — arXiv:2610.35545.",
+        "Astra: Kantorovich Attention (two-sided transport attention) for efficient quarter-degree probabilistic weather forecasting — submitted (arXiv:2610.35545).",
         `${ptmManuscript.title}: training-free posterior sampling with a noisy-to-clean map and an endpoint-only kernel matched at the input law.`,
       ],
     },

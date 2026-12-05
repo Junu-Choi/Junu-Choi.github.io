@@ -59,7 +59,7 @@ export const researchWork: ResearchWork[] = [
     title: astraPreview.title,
     shortTitle: astraPreview.title,
     place: "SNU",
-    status: "arXiv:2610.35545",
+    status: "Submitted · arXiv:2610.35545",
     forthcoming: true,
     description:
       "Quarter-degree ensemble weather forecaster combining two-sided Kantorovich Attention and self-featurised CRPS. On WeatherBench 2, Astra has better CRPS than ECMWF’s ensemble on 560 of 570 target and lead-time combinations and matches GenCast’s skill with 10.3× less hardware-normalised training compute.",

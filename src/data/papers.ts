@@ -33,7 +33,7 @@ export const papers: Paper[] = [
     year: 2026,
     title: "Efficient probabilistic weather forecasting at quarter-degree resolution",
     authors: "Junu Choi, Youngjoon Hong",
-    venue: "Preprint",
+    venue: "Submitted",
     status: "arXiv:2610.35545",
     cvDetails: [
       "Listed on the official Google Research WeatherBench 2 benchmark (0.25° global ensemble); matches GenCast’s skill with 10.3× less hardware-normalised training compute.",
