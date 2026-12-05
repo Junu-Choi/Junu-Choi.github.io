@@ -133,6 +133,11 @@ export const cv = {
 
   awards: [
     {
+      title: "Merit-based Scholarship (academic excellence)",
+      place: "Seoul National University",
+      date: "Fall 2026",
+    },
+    {
       title: "AI Fellowship (AI Graduate School Support Program)",
       place: "Seoul National University, Interdisciplinary Program in Artificial Intelligence",
       date: "2025 – present",
